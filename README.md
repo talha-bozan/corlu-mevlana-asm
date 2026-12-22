@@ -4,24 +4,22 @@ Statik site. Kurulum gerektirmez, yalnızca [Node.js](https://nodejs.org) 22 vey
 
 ## Bilgi değiştirmek
 
-Neredeyse her şey `icerik/site.json` içindedir. GitHub'da dosyayı açın, kalem simgesine basın, değiştirin, **Commit changes** deyin. Site 1-2 dakikada güncellenir. Hatalı bir saat veya kırık link varsa yayın durur, eski site açık kalır.
+GitHub'da `icerik/site.json` dosyasını açın, kalem simgesine basın, değiştirin, **Commit changes** deyin. Site 1-2 dakikada güncellenir. Hatalı bir saat veya kırık link varsa yayın durur, eski site açık kalır.
 
-| Ne değişecek? | Nerede? |
+| Ne değişecek? | `site.json` içindeki alan |
 |---|---|
-| Telefon, adres, e-posta | `icerik/site.json`: `telefon`, `adres`, `eposta` |
-| Merkezin saatleri | `icerik/site.json`: `mesai` |
-| Hekim ekleme, çıkarma, saatleri | `icerik/site.json`: `hekimler`. Saati bilinmiyorsa `"saatler": null` yazın, "telefonla sorun" görünür |
-| Resmi tatiller | `icerik/site.json`: `tatiller`. Türü `tam` veya `yarim`. **Her aralıkta yeni yılı ekleyin**; eklenmezse ana sayfadaki mesai bilgisi o yıl görünmez |
-| Dış linkler | `icerik/site.json`: `linkler`. Bozulan mamografi veya HPV linki `"goster": false` ile gizlenir |
-| Hizmet metinleri, belgeler, arama kelimeleri | `icerik/hizmetler.json` |
+| Telefon ve e-posta (yalnızca İletişim sayfasında görünür), adres | `telefon`, `eposta`, `adres` |
+| Merkezin genel saatleri | `mesai`, `kapali` |
+| Hekim ekleme, çıkarma, saatleri | `hekimler`. Saati bilinmiyorsa `"saatler": null` |
+| Dış linkler | `linkler`. Mamografi ve HPV linkleri `"goster": true` ile açılır |
+| Sayfaların altındaki tarih | `sonGuncelleme`. Her değişiklikte güncelleyin |
 
-Her değişiklikte `sonGuncelleme` tarihini de değiştirin; sayfaların altında görünür.
+Hizmet metinleri `icerik/hizmetler.json` içindedir.
 
 ## Bilgisayarda denemek
 
 ```
 node build.mjs
-node --test test.mjs
 npx serve dist
 ```
 

@@ -1,115 +1,52 @@
 {
   "hizmetler": [
     {
-      "id": "muayene", "simge": "kalp", "ad": "Muayene, iğne ve pansuman",
-      "kisa": "Hastalandığınızda ilk başvuracağınız yer aile hekiminizdir.",
+      "id": "muayene", "ad": "Muayene, iğne ve pansuman",
       "bolumler": [
-        { "metin": "Aile hekiminiz sizi muayene eder, gerekli tahlilleri ister ve tedavinizi planlar. Başka bir uzmana görünmeniz gerekiyorsa sizi yönlendirir." },
-        { "baslik": "Burada yapılanlar", "liste": ["Muayene ve sürekli kullandığınız ilaçların yazılması", "Kayıtlı hastalarımıza iğne ve pansuman", "Küçük müdahaleler", "Tek hekim raporu"] },
-        { "baslik": "Yanınızda getirin", "liste": ["T.C. kimlik kartınız", "Varsa kullandığınız ilaçların kutuları", "İğne için ilacınız ve reçeteniz"] }
-      ],
-      "arama": "igne enjeksiyon pansuman yara dikis muayene doktor hasta grip ates ilac recete yazdirma tansiyon seker rapor sevk mudahale"
+        { "metin": "Aile hekiminiz sizi muayene eder, gerekli tahlilleri ister, sürekli kullandığınız ilaçları yazar. Gerekirse sizi bir uzmana yönlendirir." },
+        { "metin": "Kayıtlı hastalarımızın iğne ve pansumanı burada yapılır. İğne için ilacınızı ve reçetenizi getirin." }
+      ]
     },
     {
-      "id": "tahlil", "simge": "tup", "ad": "Tahlil ve laboratuvar",
-      "kisa": "Kan ve idrar örneğiniz burada alınır.",
+      "id": "tahlil", "ad": "Tahlil",
       "bolumler": [
-        { "metin": "Aile hekiminizin istediği tahliller için örnek merkezimizde alınır, il halk sağlığı laboratuvarında çalışılır. Sonucunuzu e-Nabız'dan görebilir veya hekiminize sorabilirsiniz." },
-        { "baslik": "Gelmeden önce", "liste": ["Kan alma saatini telefonla sorun", "Aç gelmeniz gerekip gerekmediğini hekiminize sorun"] }
-      ],
-      "arama": "tahlil tetkik kan idrar laboratuvar seker kolesterol aclik aldirma"
+        { "metin": "Aile hekiminizin istediği tahliller için örnek burada alınır, il halk sağlığı laboratuvarında çalışılır. Aç gelmeniz gerekip gerekmediğini hekiminize sorun." }
+      ]
     },
     {
-      "id": "asi", "simge": "asi", "ad": "Aşılar",
-      "kisa": "Bebek, çocuk, gebe ve yetişkin aşıları.",
+      "id": "asi", "ad": "Aşılar",
       "bolumler": [
-        { "baslik": "Bebek ve çocuklara", "liste": ["Hepatit B", "Verem (BCG)", "Beşli karma aşı", "Zatürre (KPA)", "Kızamık, kızamıkçık, kabakulak (KKK)", "Çocuk felci", "Hepatit A", "Suçiçeği", "Difteri ve tetanos"] },
-        { "baslik": "Gebelere", "liste": ["Tetanos", "Grip", "Covid-19"] },
-        { "baslik": "Yetişkinlere", "liste": ["Tetanos", "Zatürre", "Grip", "Covid-19", "Risk grubundakilere Hepatit A ve Hepatit B"] },
-        { "metin": "Aşı günü ve o gün elimizde olan aşılar değişebilir. Gelmeden önce lütfen arayın." }
-      ],
-      "arama": "asi asilar asisi bagisiklama bebek cocuk grip zature tetanos covid korona hepatit sucicegi kizamik takvimi"
+        { "baslik": "Bebek ve çocuk", "metin": "Hepatit B, verem, beşli karma, zatürre, kızamık-kızamıkçık-kabakulak, çocuk felci, Hepatit A, suçiçeği, difteri ve tetanos." },
+        { "baslik": "Gebe", "metin": "Tetanos, grip, Covid-19." },
+        { "baslik": "Yetişkin", "metin": "Tetanos, zatürre, grip, Covid-19. Risk grubundakilere Hepatit A ve B." }
+      ]
     },
     {
-      "id": "kadin-gebelik", "simge": "bebek", "ad": "Gebelik ve kadın sağlığı",
-      "kisa": "Gebelik takibi, lohusalık, bebek izlemi ve aile planlaması.",
+      "id": "kadin-gebelik", "ad": "Gebelik, bebek ve kadın sağlığı",
       "bolumler": [
-        { "baslik": "Gebelik takibi", "metin": "Her gebe en az 4 kez izlenir. Hamile olduğunuzu öğrenince aile hekiminize haber verin; riskler erken fark edilsin." },
-        { "baslik": "Ücretsiz demir ve D vitamini", "metin": "D vitamini desteği gebeliğin 12. haftasında, demir desteği 16. haftasında başlar ve doğumdan sonra bir süre devam eder. Dozunu hekiminiz belirler." },
-        { "baslik": "Doğumdan sonra", "metin": "Lohusalıkta anne, sonrasında bebek ve çocuk düzenli olarak izlenir. Emzirme ve bebek bakımı için odamız vardır." },
-        { "baslik": "15-49 yaş kadın izlemi", "metin": "Bu yaştaki kadınlar yılda en az iki kez izlenir." },
-        { "baslik": "Evlilik ve aile planlaması", "metin": "Evlilik öncesi sağlık raporu, gebelik öncesi danışmanlık ve korunma yöntemleri hakkında bilgi alabilirsiniz." }
-      ],
-      "arama": "gebe gebelik hamile hamilelik dogum lohusa bebek cocuk izlem kadin aile planlamasi korunma evlilik raporu demir vitamini emzirme menopoz"
+        { "metin": "Her gebe en az 4 kez izlenir. Hamile olduğunuzu öğrenince aile hekiminize haber verin. Demir ve D vitamini desteği ücretsizdir." },
+        { "metin": "Doğumdan sonra anne, bebek ve çocuk izlemi sürer. 15-49 yaş kadın izlemi, aile planlaması ve evlilik öncesi sağlık raporu da burada yapılır." }
+      ]
     },
     {
-      "id": "kanser-tarama", "simge": "kurdele", "ad": "Kanser taramaları",
-      "kisa": "Erken tanı için ücretsiz taramalar.",
+      "id": "kanser-tarama", "ad": "Kanser taramaları",
       "bolumler": [
-        { "baslik": "Meme kanseri", "metin": "40-69 yaş arası kadınlara 2 yılda bir mamografi önerilir." },
-        { "baslik": "Rahim ağzı kanseri", "metin": "30-65 yaş arası kadınlardan 5 yılda bir HPV ve smear testi için örnek alınır." },
-        { "baslik": "Bağırsak kanseri", "metin": "50-70 yaş arası kadın ve erkeklere 2 yılda bir gaitada gizli kan testi yapılır." },
-        { "metin": "Bir şikâyetiniz veya ailenizde kanser öyküsü varsa yaşınızı beklemeden aile hekiminize danışın." }
-      ],
-      "arama": "kanser tarama smear simir hpv rahim agzi mamografi meme bagirsak kolon gaita gizli kan ketem"
+        { "baslik": "Meme", "metin": "40-69 yaş arası kadınlara 2 yılda bir mamografi." },
+        { "baslik": "Rahim ağzı", "metin": "30-65 yaş arası kadınlara 5 yılda bir HPV ve smear testi." },
+        { "baslik": "Bağırsak", "metin": "50-70 yaş arası kadın ve erkeklere 2 yılda bir gaitada gizli kan testi." },
+        { "metin": "Şikâyetiniz veya ailenizde kanser öyküsü varsa yaşınızı beklemeden hekiminize danışın." }
+      ]
     },
     {
-      "id": "koruyucu", "simge": "kalkan", "ad": "Koruyucu sağlık",
-      "kisa": "Hastalanmadan önce sağlığınızı korumak için.",
+      "id": "koruyucu", "ad": "Koruyucu sağlık ve danışmanlık",
       "bolumler": [
-        { "metin": "Amaç hastalığı daha başlamadan önlemektir. Kilo ve obezite izlemi, dengeli beslenme, sigarayı bırakma, aşılar ve düzenli kontroller bu hizmetin parçasıdır." }
-      ],
-      "arama": "koruyucu obezite kilo zayiflama diyet beslenme sigara birakma kontrol"
-    },
-    {
-      "id": "rehabilitasyon", "simge": "el", "ad": "Rehabilitasyon desteği",
-      "kisa": "Hastalık veya kaza sonrası günlük yaşama dönüş.",
-      "bolumler": [
-        { "metin": "Hastalık veya kaza sonrası kalan bir zorluğun günlük yaşamınızı daha az etkilemesi için aile hekiminiz yol gösterir ve gerekirse sizi ilgili birime yönlendirir." },
-        { "metin": "Evden çıkamayan yakınınız varsa evde sağlık hizmeti için bizi arayıp bilgi alabilirsiniz." }
-      ],
-      "arama": "rehabilitasyon fizik tedavi engelli sakatlik evde saglik bakim yatalak yasli"
-    },
-    {
-      "id": "danismanlik", "simge": "konusma", "ad": "Danışmanlık",
-      "kisa": "Sağlığınızla ilgili sorularınız için.",
-      "bolumler": [
-        { "metin": "Beslenme, süregelen hastalıklar, gebelik, bebek bakımı ve aile planlaması gibi konularda bilgi ve eğitim veriyoruz. Aile hekiminize veya aile sağlığı çalışanımıza sorabilirsiniz." }
-      ],
-      "arama": "danismanlik bilgi egitim soru sormak"
+        { "metin": "Kilo izlemi, beslenme, sigarayı bırakma ve süregelen hastalıklar hakkında aile hekiminizden bilgi alabilirsiniz." },
+        { "metin": "Hastalık veya kaza sonrası rehabilitasyon ve evde sağlık ihtiyacında hekiminiz sizi ilgili birime yönlendirir." }
+      ]
     }
   ],
-
-  "belgeler": [
-    { "is": "Muayene", "belge": "T.C. kimlik kartı", "sure": "Aynı gün" },
-    { "is": "Misafir hasta muayenesi", "belge": "T.C. kimlik kartı", "sure": "Aynı gün" },
-    { "is": "Aile hekimine ilk kayıt", "belge": "T.C. kimlik kartı", "sure": "1 hafta" },
-    { "is": "Aile hekimini değiştirme", "belge": "T.C. kimlik kartı, aile hekimi tercih formu, dilekçe", "sure": "1 hafta" },
-    { "is": "Hastaneye sevk", "belge": "T.C. kimlik kartı", "sure": "Aynı gün" },
-    { "is": "Tek hekim raporu", "belge": "T.C. kimlik kartı, kişisel sağlık bilgi formu", "sure": "Aynı gün" },
-    { "is": "Basit tahliller", "belge": "T.C. kimlik kartı", "sure": "3 gün" },
-    { "is": "Küçük cerrahi müdahale", "belge": "T.C. kimlik kartı", "sure": "Aynı gün" },
-    { "is": "Aşı", "belge": "T.C. kimlik kartı", "sure": "Aynı gün" },
-    { "is": "Bebek, çocuk ve kadın izlemi", "belge": "T.C. kimlik kartı", "sure": "Aynı gün" },
-    { "is": "Aile planlaması", "belge": "T.C. kimlik kartı", "sure": "Aynı gün" },
-    { "is": "Ev ziyareti", "belge": "T.C. kimlik kartı", "sure": "1 hafta" }
-  ],
-
   "basvuru": [
-    { "ad": "Çorlu İlçe Sağlık Müdürlüğü", "adres": "Muhittin Mah. Ahmet Priştina Cad. No: 8, Çorlu / Tekirdağ", "telefon": "0282 650 06 16" },
-    { "ad": "Tekirdağ İl Sağlık Müdürlüğü", "adres": "100. Yıl Mah. Hüseyin Mumcuoğlu Cad. No: 37, Süleymanpaşa / Tekirdağ", "telefon": "0282 258 22 58" }
-  ],
-
-  "digerArama": [
-    { "ad": "Randevu alma", "sayfa": "sonuclar-ve-randevu.html#randevu", "arama": "randevu mhrs 182 sira alma" },
-    { "ad": "Tahlil sonucuma bakma", "sayfa": "sonuclar-ve-randevu.html#sonuc", "arama": "tahlil sonuc sonucu sonuclari enabiz nabiz kan" },
-    { "ad": "Kanser tarama sonucu", "sayfa": "sonuclar-ve-randevu.html#tarama-sonucu", "arama": "smear mamografi hpv sonucu sonuclari kanser" },
-    { "ad": "Nöbetçi eczane", "sayfa": "sonuclar-ve-randevu.html#eczane", "arama": "nobetci eczane ilac gece acik" },
-    { "ad": "Aile hekimim kim?", "sayfa": "sonuclar-ve-randevu.html#hekimim", "arama": "aile hekimim kim doktorum kayitli" },
-    { "ad": "Çalışma saatleri", "sayfa": "calisma-saatleri.html", "arama": "saat calisma saatleri mesai acik kapali kacta tatil cumartesi pazar takvim" },
-    { "ad": "Hekimlerimiz", "sayfa": "hekimlerimiz.html", "arama": "hekim doktor doktorlar" },
-    { "ad": "Hangi belge gerekli?", "sayfa": "hangi-belge.html", "arama": "belge evrak kimlik kayit hekim degistirme sevk rapor hizmet standartlari sikayet basvuru" },
-    { "ad": "Adres ve telefon", "sayfa": "iletisim.html", "arama": "adres telefon yol tarifi nerede harita iletisim mail eposta mesaj" },
-    { "ad": "Hakkımızda ve fotoğraflar", "sayfa": "hakkimizda.html", "arama": "hakkimizda galeri foto resim misyon vizyon" }
+    { "ad": "Çorlu İlçe Sağlık Müdürlüğü", "adres": "Muhittin Mah. Ahmet Priştina Cad. No: 8, Çorlu", "telefon": "0282 650 06 16" },
+    { "ad": "Tekirdağ İl Sağlık Müdürlüğü", "adres": "100. Yıl Mah. Hüseyin Mumcuoğlu Cad. No: 37, Süleymanpaşa", "telefon": "0282 258 22 58" }
   ]
 }

@@ -16,10 +16,7 @@ const saatKontrol = (ad, saatler) => {
     for (const [b, s] of araliklar) if (!/^\d\d:\d\d$/.test(b) || !/^\d\d:\d\d$/.test(s) || b >= s) hatalar.push(`${ad}, ${gun}: hatalı saat ${b}-${s}`);
   }
 };
-saatKontrol("Merkez", site.mesai);
 for (const h of site.hekimler) if (h.saatler) saatKontrol(h.ad, h.saatler);
-for (const [yil, gunler] of Object.entries(site.tatiller))
-  for (const [t, tur] of Object.entries(gunler)) if (!t.startsWith(yil + "-") || !["tam", "yarim"].includes(tur)) hatalar.push(`Tatil hatalı: ${t} ${tur}`);
 
 await rm(yer("dist/"), { recursive: true, force: true });
 await mkdir(yer("dist/"));
@@ -51,6 +48,4 @@ for (const [d, t] of Object.entries(metin)) {
 }
 if (hatalar.length) { console.error("HATA\n" + hatalar.join("\n")); process.exit(1); }
 
-const yil = String(new Date().getFullYear() + (new Date().getMonth() === 11 ? 1 : 0));
-if (!site.tatiller[yil]) console.warn(`UYARI: ${yil} tatilleri icerik/site.json içinde yok, mesai bilgisi o yıl görünmez.`);
 console.log(`Tamam: ${Object.keys(metin).length} sayfa üretildi, linkler sağlam.${site.yayinda ? "" : " (Önizleme: arama motorlarına kapalı)"}`);
