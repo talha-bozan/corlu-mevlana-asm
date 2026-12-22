@@ -1,0 +1,125 @@
+{
+  "yayinda": false,
+  "alanAdi": "https://corlumevlanaasm.com",
+  "onizlemeYolu": "/corlu-mevlana-asm/",
+  "sonGuncelleme": "2026-12-22",
+
+  "ad": "Çorlu Mevlana Aile Sağlığı Merkezi",
+  "telefon": "0282 408 71 77",
+  "eposta": "info@corlumevlanaasm.com",
+  "adres": {
+    "satir1": "Şeyh Sinan Mah. Bülent Ecevit Bulvarı",
+    "satir2": "No: 269 D: 270E, Çorlu / Tekirdağ"
+  },
+  "haritaArama": "Mevlana Aile Sağlığı Merkezi, Bülent Ecevit Bulvarı, Çorlu, Tekirdağ",
+
+  "mesai": {
+    "pazartesi": [["08:00", "12:00"], ["13:00", "17:00"]],
+    "sali": [["08:00", "12:00"], ["13:00", "17:00"]],
+    "carsamba": [["08:00", "12:00"], ["13:00", "17:00"]],
+    "persembe": [["08:00", "12:00"], ["13:00", "17:00"]],
+    "cuma": [["08:00", "12:00"], ["13:00", "17:00"]],
+    "cumartesi": [],
+    "pazar": []
+  },
+
+  "tatiller": {
+    "2026": {},
+    "2027": {
+      "2027-01-01": "tam",
+      "2027-03-08": "yarim",
+      "2027-03-09": "tam",
+      "2027-03-10": "tam",
+      "2027-03-11": "tam",
+      "2027-04-23": "tam",
+      "2027-05-01": "tam",
+      "2027-05-15": "yarim",
+      "2027-05-16": "tam",
+      "2027-05-17": "tam",
+      "2027-05-18": "tam",
+      "2027-05-19": "tam",
+      "2027-07-15": "tam",
+      "2027-08-30": "tam",
+      "2027-10-28": "yarim",
+      "2027-10-29": "tam"
+    }
+  },
+
+  "hekimler": [
+    { "ad": "Dr. Gökçen Orhan", "saatler": null },
+    {
+      "ad": "Dr. Berat Ergişi",
+      "saatler": {
+        "pazartesi": [["08:00", "12:00"], ["13:00", "17:00"]],
+        "sali": [["08:00", "12:00"], ["13:00", "19:00"]],
+        "carsamba": [["08:00", "11:00"], ["12:00", "15:00"]],
+        "persembe": [["08:00", "12:00"], ["13:00", "17:00"]],
+        "cuma": [["08:00", "12:00"], ["13:00", "17:00"]]
+      }
+    },
+    { "ad": "Dr. Ahmet Bahadırhan Türkeş", "saatler": null },
+    {
+      "ad": "Dr. Yekta Coşkun",
+      "saatler": {
+        "pazartesi": [["08:00", "12:00"], ["13:00", "17:00"]],
+        "sali": [["08:00", "12:00"], ["13:00", "17:00"]],
+        "carsamba": [["08:00", "12:00"], ["13:00", "17:00"]],
+        "persembe": [["08:00", "12:00"], ["13:00", "17:00"]],
+        "cuma": [["08:00", "12:00"], ["13:00", "17:00"]]
+      }
+    },
+    {
+      "ad": "Dr. Yağız Öznur",
+      "saatler": {
+        "pazartesi": [["08:00", "12:00"], ["13:00", "19:00"]],
+        "sali": [["08:00", "11:00"], ["12:00", "15:00"]],
+        "carsamba": [["08:00", "12:00"], ["13:00", "17:00"]],
+        "persembe": [["08:00", "12:00"], ["13:00", "17:00"]],
+        "cuma": [["08:00", "12:00"], ["13:00", "17:00"]]
+      }
+    }
+  ],
+
+  "linkler": {
+    "mhrs": { "goster": true, "adres": "https://mhrs.gov.tr/vatandas/" },
+    "enabiz": { "goster": true, "adres": "https://www.enabiz.gov.tr/" },
+    "hekimim": { "goster": true, "adres": "https://www.turkiye.gov.tr/aile-hekim-bilgisi" },
+    "eczane": { "goster": true, "adres": "https://www.teo.org.tr/nobetci-eczaneler" },
+    "mamografi": { "goster": false, "adres": "https://mmtarama.saglik.gov.tr/randevu/mamografi-sonuc-sorgula" },
+    "hpv": { "goster": false, "adres": "https://hpvtarama.saglik.gov.tr/duyurular/SonucSorgula" },
+    "obezite": { "goster": true, "adres": "https://hsgm.saglik.gov.tr/tr/obezite" },
+    "beslenme": { "goster": true, "adres": "https://hsgm.saglik.gov.tr/tr/beslenme" },
+    "ilSaglik": { "goster": true, "adres": "https://tekirdagism.saglik.gov.tr/" },
+    "bakanlik": { "goster": true, "adres": "https://www.saglik.gov.tr/" }
+  },
+
+  "galeri": [
+    { "dosya": "giris.webp", "en": 750, "boy": 1000, "yazi": "Giriş ve sıra alma cihazı" },
+    { "dosya": "koridor.webp", "en": 750, "boy": 1000, "yazi": "Koridor ve tekerlekli sandalye" },
+    { "dosya": "bebek-asi.webp", "en": 750, "boy": 1000, "yazi": "Bebek aşı ve izlem odası" },
+    { "dosya": "gebe-izlem.webp", "en": 750, "boy": 1000, "yazi": "Bebek bakım ve gebe izlem odaları" },
+    { "dosya": "mudahale.webp", "en": 750, "boy": 1000, "yazi": "Müdahale odası" },
+    { "dosya": "engelli-wc.webp", "en": 1000, "boy": 750, "yazi": "Engelli tuvaleti" }
+  ],
+
+  "eskiAdresler": {
+    "sayfa-hakkimizda-1": "hakkimizda.html",
+    "sayfa-misyon-2": "hakkimizda.html",
+    "sayfa-vizyonumuz-3": "hakkimizda.html",
+    "sayfa-hizmet-standartlari-4": "hangi-belge.html",
+    "sayfa-nobetci-eczane-5": "sonuclar-ve-randevu.html#eczane",
+    "sayfa-asi-takvimi-6": "hizmetlerimiz.html#asi",
+    "sayfa-calisma-takvimi-7": "calisma-saatleri.html",
+    "hizmetler": "hizmetlerimiz.html",
+    "doktorlarimiz": "hekimlerimiz.html",
+    "resim-galerisi": "hakkimizda.html#galeri",
+    "hizmet-koruyucu-saglik-hizmetleri-1": "hizmetlerimiz.html#koruyucu",
+    "hizmet-rehabilite-edici-saglik-hizmetleri-11": "hizmetlerimiz.html#rehabilitasyon",
+    "hizmet-kanser-taramalari-12": "hizmetlerimiz.html#kanser-tarama",
+    "hizmet-anne-ve-kadin-sagligi-hizmetleri-13": "hizmetlerimiz.html#kadin-gebelik",
+    "hizmet-bagisiklama-hizmetleri-15": "hizmetlerimiz.html#asi",
+    "hizmet-tedavi-edici-saglik-hizmetleri-17": "hizmetlerimiz.html#muayene",
+    "hizmet-laboratuvar-hizmetleri-18": "hizmetlerimiz.html#tahlil",
+    "hizmet-danismanlik-19": "hizmetlerimiz.html#danismanlik"
+  }
+}
