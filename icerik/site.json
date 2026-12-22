@@ -10,11 +10,17 @@
     "satir1": "Şeyh Sinan Mah. Bülent Ecevit Bulvarı",
     "satir2": "No: 269 D: 270E, Çorlu / Tekirdağ"
   },
-  "mesai": "Hafta içi 08:00 – 12:00 ve 13:00 – 17:00",
+  "mesai": "Hafta içi 08:00 – 12:00 ve 13:00 – 17:00",
   "hekimler": [
     {
-      "ad": "Dr. Gökçen Orhan",
-      "saatler": null
+      "ad": "Dr. Yekta Coşkun",
+      "saatler": {
+        "pazartesi": [["08:00", "12:00"], ["13:00", "17:00"]],
+        "sali": [["08:00", "12:00"], ["13:00", "17:00"]],
+        "carsamba": [["08:00", "12:00"], ["13:00", "17:00"]],
+        "persembe": [["08:00", "12:00"], ["13:00", "17:00"]],
+        "cuma": [["08:00", "12:00"], ["13:00", "17:00"]]
+      }
     },
     {
       "ad": "Dr. Berat Ergişi",
@@ -27,28 +33,16 @@
       }
     },
     {
+      "ad": "Dr. Gökçen Orhan",
+      "saatler": null
+    },
+    {
       "ad": "Dr. Ahmet Bahadırhan Türkeş",
       "saatler": null
     },
     {
-      "ad": "Dr. Yekta Coşkun",
-      "saatler": {
-        "pazartesi": [["08:00", "12:00"], ["13:00", "17:00"]],
-        "sali": [["08:00", "12:00"], ["13:00", "17:00"]],
-        "carsamba": [["08:00", "12:00"], ["13:00", "17:00"]],
-        "persembe": [["08:00", "12:00"], ["13:00", "17:00"]],
-        "cuma": [["08:00", "12:00"], ["13:00", "17:00"]]
-      }
-    },
-    {
-      "ad": "Dr. Yağız Öznur",
-      "saatler": {
-        "pazartesi": [["08:00", "12:00"], ["13:00", "19:00"]],
-        "sali": [["08:00", "11:00"], ["12:00", "15:00"]],
-        "carsamba": [["08:00", "12:00"], ["13:00", "17:00"]],
-        "persembe": [["08:00", "12:00"], ["13:00", "17:00"]],
-        "cuma": [["08:00", "12:00"], ["13:00", "17:00"]]
-      }
+      "ad": "Dr. Gökçen Tor",
+      "saatler": null
     }
   ],
   "linkler": {
@@ -79,22 +73,22 @@
   },
   "galeri": [
     {
-      "dosya": "giris.webp",
+      "dosya": "gebe-izlem.webp",
       "en": 750,
       "boy": 1000,
-      "yazi": "Giriş ve sıra alma cihazı"
+      "yazi": "Bebek bakım ve gebe izlem odaları"
     },
     {
-      "dosya": "koridor.webp",
+      "dosya": "mudahale.webp",
       "en": 750,
       "boy": 1000,
-      "yazi": "Koridor ve tekerlekli sandalye"
+      "yazi": "Müdahale odası"
     },
     {
-      "dosya": "bebek-asi.webp",
-      "en": 750,
-      "boy": 1000,
-      "yazi": "Bebek aşı ve izlem odası"
+      "dosya": "engelli-wc.webp",
+      "en": 1000,
+      "boy": 750,
+      "yazi": "Engelli tuvaleti"
     }
   ],
   "eskiAdresler": {

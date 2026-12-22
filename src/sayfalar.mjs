@@ -9,6 +9,7 @@ const dis = (link, yazi) => `<p><a class="git" href="${link.adres}">${yazi}</a><
 
 export function sayfalar(site, h) {
   const L = site.linkler;
+  const mesai = site.mesai.replace(/\d\d:\d\d – \d\d:\d\d/g, (s) => `<span class="saat">${s}</span>`);
   const kok = site.yayinda ? "/" : site.onizlemeYolu;
   const tarama = [L.mamografi.goster && dis(L.mamografi, "Mamografi sonucu sayfasını aç"), L.hpv.goster && dis(L.hpv, "Smear ve HPV sonucu sayfasını aç")].filter(Boolean);
 
@@ -19,17 +20,28 @@ export function sayfalar(site, h) {
       govde: `<section class="giris"><div class="kap giris-ic">
 <div><h1>${site.ad}</h1>
 <p>${site.adres.satir1}<br>${site.adres.satir2}</p>
-<p>${site.mesai}<br>${site.kapali}</p></div>
-<img src="varlik/foto/giris.webp" width="750" height="1000" alt="" fetchpriority="high">
+<p>${mesai}<br>${site.kapali}</p></div>
+<img src="varlik/foto/giris.webp" width="750" height="1000" alt="Merkezin girişi: sıra alma cihazı ve bekleme koltukları" fetchpriority="high">
 </div></section>
-<div class="kap">
-<ul class="levhalar">
+<div class="kap ana">
+<section class="yan"><div><h2>Merkezimiz</h2>
+<p>Çorlu Şeyh Sinan Mahallesi’nde aile hekimlerimiz ve aile sağlığı çalışanlarımızla hizmet veriyoruz. Muayene, aşı, tahlil, gebelik ve bebek izlemi, iğne, pansuman ve kanser taramaları merkezimizde yapılır.</p>
+<p>Her hastamızı kayıtlı olduğu aile hekimi izler. Böylece hekiminiz sizi, geçmişinizi ve kullandığınız ilaçları bilir.</p></div>
+<img src="varlik/foto/koridor.webp" width="750" height="1000" alt="Merkezin koridoru ve hasta odaları"></section>
+<section><h2>Hekimlerimiz</h2>
+<ul class="isimler">${site.hekimler.map((x) => `<li>${x.ad}</li>`).join("")}</ul></section>
+<section class="yan ters"><div><h2>Merkeze geldiğinizde</h2>
+<p>T.C. kimlik kartınızı yanınıza alın. Girişteki cihazdan sıra alınca kendi hekiminize yönlendirilirsiniz. Yerdeki kırmızı ayak izleri size yolu gösterir.</p>
+<p>Bebek aşıları ve izlemleri ayrı bir odada yapılır.</p></div>
+<img src="varlik/foto/bebek-asi.webp" width="750" height="1000" alt="Bebek aşı ve izlem odasının girişi"></section>
+<section><h2>Merkeze gelmeden yapabilecekleriniz</h2>
+<p>Randevu almak, tahlil sonucuna bakmak veya nöbetçi eczane öğrenmek için merkeze gelmeniz gerekmez.</p>
+<ul class="linkler">
 <li><a href="randevu-ve-sonuclar.html#randevu">Randevu almak</a></li>
-<li><a href="randevu-ve-sonuclar.html#sonuc">Tahlil sonucuma bakmak</a></li>
-<li><a href="hekimler-ve-saatler.html">Hekimimin saatlerini görmek</a></li>
+<li><a href="randevu-ve-sonuclar.html#sonuc">Tahlil sonucuna bakmak</a></li>
+<li><a href="hekimler-ve-saatler.html">Hekim saatlerini görmek</a></li>
 <li><a href="randevu-ve-sonuclar.html#eczane">Nöbetçi eczane bulmak</a></li>
-</ul>
-<p>Merkeze gelirken T.C. kimlik kartınızı yanınıza alın. Girişteki cihazdan sıra alınca kendi hekiminize yönlendirilirsiniz.</p>
+</ul></section>
 </div>`,
     },
     {
@@ -53,10 +65,10 @@ ${dis(L.eczane, "Eczacı Odası listesini aç")}</section></div>`,
       dosya: "hekimler-ve-saatler.html", baslik: "Hekimler ve Saatler",
       aciklama: `${site.ad} aile hekimleri ve çalışma saatleri.`,
       govde: `<div class="kap"><h1>Hekimler ve Saatler</h1>
-<p><b>${site.mesai}.</b> ${site.kapali} Hekimlerin saatleri farklı olabilir, izin ve görev nedeniyle değişebilir.</p>
+<p><b>${mesai}.</b> ${site.kapali} Hekimlerin saatleri farklı olabilir, izin ve görev nedeniyle değişebilir.</p>
 <ul class="hekimler">
 ${site.hekimler.map((x) => `<li><h2>${x.ad}</h2>
-${x.saatler ? saatTablosu(x.saatler, x.ad) : "<p>Saatlerini merkezimizden öğrenebilirsiniz.</p>"}</li>`).join("\n")}
+${x.saatler ? saatTablosu(x.saatler, x.ad) : "<p>Çalışma saatleri yakında eklenecek.</p>"}</li>`).join("\n")}
 </ul></div>`,
     },
     {
