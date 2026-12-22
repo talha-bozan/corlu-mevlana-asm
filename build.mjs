@@ -1,5 +1,6 @@
 // Siteyi üretir: node build.mjs  ->  dist/
 import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { sayfaYap, SAYFALAR } from "./src/sablon.mjs";
 import { sayfalar } from "./src/sayfalar.mjs";
 
@@ -22,7 +23,11 @@ await rm(yer("dist/"), { recursive: true, force: true });
 await mkdir(yer("dist/"));
 await cp(yer("src/varlik/"), yer("dist/varlik/"), { recursive: true });
 
-for (const s of sayfalar(site, hizmet)) await writeFile(yer("dist/" + s.dosya), sayfaYap(site, s));
+// Dosya değişince adresi de değişsin ki tarayıcı eski tasarımı hafızadan göstermesin.
+const surum = {};
+for (const d of ["stil.css", "site.js"]) surum[d] = createHash("sha256").update(await readFile(yer("src/varlik/" + d))).digest("hex").slice(0, 8);
+for (const s of sayfalar(site, hizmet))
+  await writeFile(yer("dist/" + s.dosya), sayfaYap(site, s).replace(/varlik\/(stil\.css|site\.js)"/g, (_, d) => `varlik/${d}?v=${surum[d]}"`));
 
 for (const [eski, yeni] of Object.entries(site.eskiAdresler))
   await writeFile(yer(`dist/${eski}.html`), `<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sayfa taşındı</title><meta name="robots" content="noindex"><link rel="canonical" href="${site.alanAdi}/${yeni.split("#")[0]}"><meta http-equiv="refresh" content="0; url=${yeni}"><p style="font:1.5rem sans-serif;padding:1rem">Bu sayfa taşındı. <a href="${yeni}">Yeni sayfaya git</a></p></html>\n`);
@@ -40,7 +45,7 @@ for (const [d, t] of Object.entries(metin)) {
   for (let l of linkler) {
     if (/^(https?:|tel:|mailto:)/.test(l)) continue;
     if (d === "404.html" && l.startsWith(kok404)) l = l.slice(kok404.length) || "./";
-    let [dosya, bolum] = l.split("#");
+    let [dosya, bolum] = l.replace(/\?v=\w+$/, "").split("#");
     dosya = dosya === "" ? d : dosya === "./" ? "index.html" : dosya;
     if (!dosyalar.includes(dosya)) hatalar.push(`${d}: kırık link ${l}`);
     else if (bolum && !metin[dosya].includes(`id="${bolum}"`)) hatalar.push(`${d}: bölüm yok ${l}`);
